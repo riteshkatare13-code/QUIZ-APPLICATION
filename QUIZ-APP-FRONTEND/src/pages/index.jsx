@@ -1,3 +1,5 @@
 export { Home } from "./Home/Home.jsx"
 export { Login } from "./Login/Login.jsx"
 export { Quiz } from "./Quiz/Quiz.jsx"
+export { Result } from "./Result/result.jsx"
+export { SignUp } from "./SignUp/SignUp.jsx"

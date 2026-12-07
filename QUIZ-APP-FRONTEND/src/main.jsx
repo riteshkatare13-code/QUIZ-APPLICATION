@@ -7,11 +7,15 @@ import { BrowserRouter } from 'react-router-dom'
 
 import { AuthProvider } from './context/index.js'
 
+import { QuizProvider } from './context/index.js'
+
 createRoot(document.getElementById('root')).render(
   <StrictMode>
     <BrowserRouter>
       <AuthProvider>
-        <App />
+        <QuizProvider>
+           <App />
+        </QuizProvider>
       </AuthProvider>
     </BrowserRouter>
   </StrictMode>,

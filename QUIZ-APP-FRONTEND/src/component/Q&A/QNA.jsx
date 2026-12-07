@@ -1,48 +1,98 @@
-import { useState, useEffect } from "react";
-
 import "./QNA.css";
-import logoImg from "../../assets/iron-man-marvel-superheroes-amoled-pitch-black-minimal-art-3840x2160-6293.png";
+import { useQuiz } from "../../context";
+import { useNavigate } from "react-router-dom";
+import { useEffect } from "react";
+
+export const QuestionAndOptions = ({quizData}) => {
+
+  const navigate = useNavigate();
 
 
+  
+  const { type, quiz } = quizData;
 
-export const QuestionAndOptions = () => {
 
+  const { index, score, quizDispatch, selectedOption } = useQuiz();
 
+  const handleNextQuestionClick = () => {
+    localStorage.setItem("index", index + 1)
+    if(index !== quiz.length - 1){
+      quizDispatch({
+        type: "NEXT_QUESTION"
+      })
+    }else{
+      quizDispatch({
+        type: "SUBMIT"
+      })
+      navigate("/result")
+    }
+  }
 
-  return (
-    <main className="d-flex justify-center qna-main">
+  const handleOptionClick = (optionId, isCorrect) => {
+    quizDispatch({
+      type: "SET_SELECTED_OPTION",
+      payload: { optionId, isCorrect }
+    })
+  }
+
+  const handleQuizClick = () => {
+    quizDispatch({
+      type:"QUIT"
+    })
+    navigate("/")
+  }
+  
+
+  useEffect(() => {
+    localStorage.setItem("option", selectedOption);
+    localStorage.setItem("Score", score)
+  }, [selectedOption])
+
+  return(
+    <main className="d-flex justify-center qns-main">
       <section className="question-dialog container-flex">
-        <div className="card-banner">
-          <img src={logoImg} alt="Marvel Stack" className="banner-img" />
-          <h2 className="d-flex justify-center qna-title">
-            MARVEL STACK
-          </h2>
-        </div>
+        <h2 className="d-flex justify-center qns-title">
+          {type}
+        </h2>
 
-        <div className="qna-score">
-          <span>Question: 1/4</span>
-          <span className="score">Score : 0</span>
+        <div className="qns-score">
+          <span>Question: {index + 1}/{quiz && quiz.length}</span>
+          <span className="score">Score: {score}</span>
         </div>
 
         <div className="question">
-          <span>Q1: abrakadabra</span>
+          <span>Q{index + 1}: {quiz && quiz[index].question}</span>
         </div>
 
         <div className="options-box">
-          <button className="button option d-flex justify-center">A</button>
-          <button className="button option d-flex justify-center">B</button>
-          <button className="button option d-flex justify-center">C</button>
-          <button className="button option d-flex justify-center">D</button>
+          {
+            quiz && quiz[index].options.map(({ id, option, isCorrect }) => (
+              <button
+                key={id}
+                disabled={Boolean(selectedOption)}
+                className={`button option d-flex justify-center ${
+                  selectedOption && isCorrect ? "Success" : ""
+                } ${selectedOption && selectedOption === id && !isCorrect ? "error" : ""}`}
+                onClick={() => handleOptionClick(id, isCorrect)}
+              >
+                {option}
+              </button>
+            ))
+          }
+
         </div>
 
         <div className="nxt-btn-container">
           <div className="d-flex gap">
-            <button className="play-btn button btn-primary cursor">QUIT</button>
-            <button className="play-btn button btn-primary cursor">Next Question</button>
-            <button></button>
+            <button className="play-btn button btn-secondary cursor" onClick={handleQuizClick}>Quit</button>
+            <button className="nxt-qstn play-now-btn button btn-primary cursor" onClick={handleNextQuestionClick}>
+              {
+                index === quiz.length - 1 ? "Submit" : "Next Question"
+              }
+            </button>
           </div>
         </div>
       </section>
     </main>
-  );
-};
+  )
+}

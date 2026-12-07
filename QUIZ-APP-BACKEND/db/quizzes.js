@@ -452,7 +452,7 @@ const quizzes = [
   {
     id: uuid(),
     category: "Mathematics",
-    image: "/images/mathematics.svg",
+    image: "/images/mathematics.jpg",
     type: "Mathematics STACK",
     description: "Numbers, shapes and logic.",
     quiz: [

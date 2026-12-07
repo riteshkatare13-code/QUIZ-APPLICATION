@@ -22,6 +22,14 @@ export const authReducer = (state, {type, payload}) => {
                 ...state,
                 token: payload
             })
+
+        case "LOGOUT":
+            return({
+                ...state,
+                token: "",
+                username: "",
+                password : ""
+            })
         default:
             return state
     }

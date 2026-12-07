@@ -7,7 +7,7 @@ const AuthContext = createContext();
 const initialState = {
     username: "",
     password: "",
-    token: ""
+    token: "",
 }
 
 const AuthProvider = ({children}) => {
@@ -22,13 +22,13 @@ const AuthProvider = ({children}) => {
 
 
 
-    const [{ username, password, token }, authDispatch] = useReducer(authReducer, initialState);
+    const [{ username, password, token}, authDispatch] = useReducer(authReducer, initialState);
 
 
 
 
     return(  
-        <AuthContext.Provider value={{username, password, token,  authDispatch}}>
+        <AuthContext.Provider value={{username, password, token, authDispatch}}>
             {children}
         </AuthContext.Provider>
     )
