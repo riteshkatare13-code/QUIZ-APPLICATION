@@ -155,3 +155,19 @@ quizify/
 * **Frontend:** React.js (Hooks, Context API)
 * **Routing:** React Router DOM
 * **Styling:** CSS3 / Inline Component Styling
+
+## **📸 Screenshots & Demo**
+
+ <img width="1526" height="640" alt="Screenshot 2026-12-09 161530" src="https://github.com/user-attachments/assets/15f12c09-22c9-4b53-9f08-e9be20dad10d" />
+
+ <img width="1430" height="685" alt="Screenshot 2026-12-09 161620" src="https://github.com/user-attachments/assets/156c54b5-dab1-4299-b51f-7772f2b8ef70" />
+
+
+
+
+
+
+
+
+
+
