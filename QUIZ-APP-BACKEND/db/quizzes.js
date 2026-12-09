@@ -601,7 +601,8 @@ const quizzes = [
   {
     id: uuid(),
     category: "Food",
-    image: "/images/food.svg",
+    image: "/images/food.jpg",
+    video: "/videos/food.mp4",
     type: "Food STACK",
     description: "A tasty trivia round.",
     quiz: [
@@ -650,7 +651,8 @@ const quizzes = [
   {
     id: uuid(),
     category: "Music",
-    image: "/images/music.svg",
+    image: "/images/music.jpg",
+    video: "/videos/music.mp4",
     type: "Music STACK",
     description: "Hit the right note.",
     quiz: [
@@ -699,7 +701,8 @@ const quizzes = [
   {
     id: uuid(),
     category: "Mythology",
-    image: "/images/mythology.svg",
+    image: "/images/mythology.jpg",
+    video: "/videos/mythology.mp4",
     type: "Mythology STACK",
     description: "Gods, heroes and legends.",
     quiz: [
@@ -748,7 +751,8 @@ const quizzes = [
   {
     id: uuid(),
     category: "Human Body",
-    image: "/images/human-body.svg",
+    image: "/images/human_body.jpg",
+    video: "/videos/human_body.mp4",
     type: "Human Body STACK",
     description: "Know your own anatomy.",
     quiz: [
@@ -796,106 +800,9 @@ const quizzes = [
   },
   {
     id: uuid(),
-    category: "Chemistry",
-    image: "/images/chemistry.svg",
-    type: "Chemistry STACK",
-    description: "Elements and reactions.",
-    quiz: [
-      {
-        id: uuid(),
-        question: "What is the chemical symbol for gold?",
-        options: [
-          { id: uuid(), option: "Au", isCorrect: true },
-          { id: uuid(), option: "Ag", isCorrect: false },
-          { id: uuid(), option: "Go", isCorrect: false },
-          { id: uuid(), option: "Gd", isCorrect: false },
-        ],
-      },
-      {
-        id: uuid(),
-        question: "What is the atomic number of hydrogen?",
-        options: [
-          { id: uuid(), option: "8", isCorrect: false },
-          { id: uuid(), option: "1", isCorrect: true },
-          { id: uuid(), option: "2", isCorrect: false },
-          { id: uuid(), option: "10", isCorrect: false },
-        ],
-      },
-      {
-        id: uuid(),
-        question: "What is the pH of pure water at room temperature?",
-        options: [
-          { id: uuid(), option: "10", isCorrect: false },
-          { id: uuid(), option: "7", isCorrect: true },
-          { id: uuid(), option: "1", isCorrect: false },
-          { id: uuid(), option: "14", isCorrect: false },
-        ],
-      },
-      {
-        id: uuid(),
-        question: "Which gas makes up most of Earth's atmosphere?",
-        options: [
-          { id: uuid(), option: "Argon", isCorrect: false },
-          { id: uuid(), option: "Nitrogen", isCorrect: true },
-          { id: uuid(), option: "Carbon dioxide", isCorrect: false },
-          { id: uuid(), option: "Oxygen", isCorrect: false },
-        ],
-      },
-    ],
-  },
-  {
-    id: uuid(),
-    category: "Physics",
-    image: "/images/physics.svg",
-    type: "Physics STACK",
-    description: "Forces, energy and motion.",
-    quiz: [
-      {
-        id: uuid(),
-        question: "What is the SI unit of force?",
-        options: [
-          { id: uuid(), option: "Newton", isCorrect: true },
-          { id: uuid(), option: "Joule", isCorrect: false },
-          { id: uuid(), option: "Watt", isCorrect: false },
-          { id: uuid(), option: "Pascal", isCorrect: false },
-        ],
-      },
-      {
-        id: uuid(),
-        question: "About how fast does light travel in a vacuum?",
-        options: [
-          { id: uuid(), option: "30,000 km per second", isCorrect: false },
-          { id: uuid(), option: "300,000 km per second", isCorrect: true },
-          { id: uuid(), option: "3,000 km per second", isCorrect: false },
-          { id: uuid(), option: "3 million km per second", isCorrect: false },
-        ],
-      },
-      {
-        id: uuid(),
-        question: "Who developed the theory of general relativity?",
-        options: [
-          { id: uuid(), option: "Niels Bohr", isCorrect: false },
-          { id: uuid(), option: "Isaac Newton", isCorrect: false },
-          { id: uuid(), option: "Galileo Galilei", isCorrect: false },
-          { id: uuid(), option: "Albert Einstein", isCorrect: true },
-        ],
-      },
-      {
-        id: uuid(),
-        question: "Which force pulls objects towards the Earth?",
-        options: [
-          { id: uuid(), option: "Magnetism", isCorrect: false },
-          { id: uuid(), option: "Friction", isCorrect: false },
-          { id: uuid(), option: "Tension", isCorrect: false },
-          { id: uuid(), option: "Gravity", isCorrect: true },
-        ],
-      },
-    ],
-  },
-  {
-    id: uuid(),
     category: "Cars",
-    image: "/images/cars.svg",
+    image: "/images/car.jpg",
+    video: "/videos/car.mp4",
     type: "Cars STACK",
     description: "Start your engines.",
     quiz: [
@@ -944,7 +851,8 @@ const quizzes = [
   {
     id: uuid(),
     category: "Art",
-    image: "/images/art.svg",
+    image: "/images/art.png",
+    video: "/videos/art.mp4",
     type: "Art STACK",
     description: "A gallery of questions.",
     quiz: [
@@ -992,155 +900,9 @@ const quizzes = [
   },
   {
     id: uuid(),
-    category: "Environment",
-    image: "/images/environment.svg",
-    type: "Environment STACK",
-    description: "Care for our planet.",
-    quiz: [
-      {
-        id: uuid(),
-        question: "Which gas is the main contributor to human-driven global warming?",
-        options: [
-          { id: uuid(), option: "Helium", isCorrect: false },
-          { id: uuid(), option: "Neon", isCorrect: false },
-          { id: uuid(), option: "Carbon dioxide", isCorrect: true },
-          { id: uuid(), option: "Argon", isCorrect: false },
-        ],
-      },
-      {
-        id: uuid(),
-        question: "Which atmospheric layer protects us from harmful UV rays?",
-        options: [
-          { id: uuid(), option: "Exosphere", isCorrect: false },
-          { id: uuid(), option: "Ionosphere", isCorrect: false },
-          { id: uuid(), option: "Ozone layer", isCorrect: true },
-          { id: uuid(), option: "Troposphere", isCorrect: false },
-        ],
-      },
-      {
-        id: uuid(),
-        question: "Which of these is a renewable energy source?",
-        options: [
-          { id: uuid(), option: "Solar power", isCorrect: true },
-          { id: uuid(), option: "Coal", isCorrect: false },
-          { id: uuid(), option: "Natural gas", isCorrect: false },
-          { id: uuid(), option: "Petrol", isCorrect: false },
-        ],
-      },
-      {
-        id: uuid(),
-        question: "On which date is World Environment Day observed?",
-        options: [
-          { id: uuid(), option: "22 April", isCorrect: false },
-          { id: uuid(), option: "5 June", isCorrect: true },
-          { id: uuid(), option: "1 January", isCorrect: false },
-          { id: uuid(), option: "16 September", isCorrect: false },
-        ],
-      },
-    ],
-  },
-  {
-    id: uuid(),
-    category: "Bollywood",
-    image: "/images/bollywood.svg",
-    type: "Bollywood STACK",
-    description: "Lights, camera, Bollywood!",
-    quiz: [
-      {
-        id: uuid(),
-        question: "Who directed the film Lagaan?",
-        options: [
-          { id: uuid(), option: "Rajkumar Hirani", isCorrect: false },
-          { id: uuid(), option: "Sanjay Leela Bhansali", isCorrect: false },
-          { id: uuid(), option: "Karan Johar", isCorrect: false },
-          { id: uuid(), option: "Ashutosh Gowariker", isCorrect: true },
-        ],
-      },
-      {
-        id: uuid(),
-        question: "In which year was the film Sholay released?",
-        options: [
-          { id: uuid(), option: "1965", isCorrect: false },
-          { id: uuid(), option: "1975", isCorrect: true },
-          { id: uuid(), option: "1995", isCorrect: false },
-          { id: uuid(), option: "1985", isCorrect: false },
-        ],
-      },
-      {
-        id: uuid(),
-        question: "Which actor is popularly called King Khan?",
-        options: [
-          { id: uuid(), option: "Saif Ali Khan", isCorrect: false },
-          { id: uuid(), option: "Salman Khan", isCorrect: false },
-          { id: uuid(), option: "Aamir Khan", isCorrect: false },
-          { id: uuid(), option: "Shah Rukh Khan", isCorrect: true },
-        ],
-      },
-      {
-        id: uuid(),
-        question: "In which film do the characters Rancho, Farhan and Raju appear?",
-        options: [
-          { id: uuid(), option: "3 Idiots", isCorrect: true },
-          { id: uuid(), option: "Chhichhore", isCorrect: false },
-          { id: uuid(), option: "Zindagi Na Milegi Dobara", isCorrect: false },
-          { id: uuid(), option: "Dil Chahta Hai", isCorrect: false },
-        ],
-      },
-    ],
-  },
-  {
-    id: uuid(),
-    category: "Inventions",
-    image: "/images/inventions.svg",
-    type: "Inventions STACK",
-    description: "Ideas that changed the world.",
-    quiz: [
-      {
-        id: uuid(),
-        question: "Who is credited with inventing the telephone?",
-        options: [
-          { id: uuid(), option: "Guglielmo Marconi", isCorrect: false },
-          { id: uuid(), option: "Thomas Edison", isCorrect: false },
-          { id: uuid(), option: "Nikola Tesla", isCorrect: false },
-          { id: uuid(), option: "Alexander Graham Bell", isCorrect: true },
-        ],
-      },
-      {
-        id: uuid(),
-        question: "Who is credited with developing the practical electric light bulb?",
-        options: [
-          { id: uuid(), option: "Isaac Newton", isCorrect: false },
-          { id: uuid(), option: "Thomas Edison", isCorrect: true },
-          { id: uuid(), option: "James Watt", isCorrect: false },
-          { id: uuid(), option: "Benjamin Franklin", isCorrect: false },
-        ],
-      },
-      {
-        id: uuid(),
-        question: "Who invented the World Wide Web?",
-        options: [
-          { id: uuid(), option: "Mark Zuckerberg", isCorrect: false },
-          { id: uuid(), option: "Tim Berners-Lee", isCorrect: true },
-          { id: uuid(), option: "Bill Gates", isCorrect: false },
-          { id: uuid(), option: "Steve Jobs", isCorrect: false },
-        ],
-      },
-      {
-        id: uuid(),
-        question: "Who introduced the movable-type printing press in Europe?",
-        options: [
-          { id: uuid(), option: "Marco Polo", isCorrect: false },
-          { id: uuid(), option: "Johannes Gutenberg", isCorrect: true },
-          { id: uuid(), option: "Leonardo da Vinci", isCorrect: false },
-          { id: uuid(), option: "Galileo Galilei", isCorrect: false },
-        ],
-      },
-    ],
-  },
-  {
-    id: uuid(),
     category: "Dinosaurs",
-    image: "/images/dinosaurs.svg",
+    image: "/images/dianasour.jpg",
+    video: "/videos/dianasour.mp4",
     type: "Dinosaurs STACK",
     description: "Back to the Mesozoic.",
     quiz: [
@@ -1189,7 +951,8 @@ const quizzes = [
   {
     id: uuid(),
     category: "Currencies",
-    image: "/images/currencies.svg",
+    image: "/images/currencies.jpg",
+    video: "/videos/currencies.mp4",
     type: "Currencies STACK",
     description: "Money around the world.",
     quiz: [
