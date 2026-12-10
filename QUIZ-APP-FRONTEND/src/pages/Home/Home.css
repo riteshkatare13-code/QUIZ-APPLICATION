@@ -1,38 +1,211 @@
-/* Main Page Layout Container */
-main {
-  box-sizing: border-box;
-  padding: 40px 24px;
-  min-height: calc(100vh - 70px); /* Adjust 70px to match your Navbar height */
-  background-color: #fafafa; /* Clean, light neutral background */
+.home-wrapper {
+  min-height: calc(100vh - 70px);
+  padding: 1.5rem 1.25rem 3rem;
+  background-color: #f8fafc;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body.dark-theme .home-wrapper {
+  background-color: #0f172a;
+}
+
+/* Left-Aligned Filter & Search Section */
+.filter-section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 1rem;
+  width: 100%;
+  margin: 0 0 2rem 0;
+  padding: 0;
+}
+
+/* Search Input Styling */
+.search-box {
+  position: relative;
+  width: 100%;
+  max-width: 340px;
+}
+
+.search-input {
+  width: 100%;
+  height: 40px;
+  padding: 0 2.2rem 0 1.1rem;
+  font-size: 0.92rem;
+  border-radius: 9999px;
+  border: 2px solid transparent;
+  background: 
+    linear-gradient(#ffffff, #ffffff) padding-box,
+    linear-gradient(135deg, #6366f1, #ec4899, #f59e0b) border-box;
+  color: #0f172a;
+  outline: none;
+  box-shadow: 0 3px 10px rgba(99, 102, 241, 0.08);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.search-input:focus {
+  box-shadow: 0 4px 14px rgba(139, 92, 246, 0.25);
+}
+
+body.dark-theme .search-input {
+  background: 
+    linear-gradient(#1e293b, #1e293b) padding-box,
+    linear-gradient(135deg, #6366f1, #ec4899, #f59e0b) border-box;
+  color: #f8fafc;
+}
+
+body.dark-theme .search-input::placeholder {
+  color: #94a3b8;
+}
+
+.clear-search-btn {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  color: #64748b;
+  cursor: pointer;
+}
+
+/* Left-Aligned Chip Container */
+.radio-group {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.6rem;
   width: 100%;
 }
 
-/* Utility Flexbox Classes (Matching your JSX attributes) */
-.d-flex {
-  display: flex;
-  flex-wrap: wrap; /* Allows cards to wrap to the next line on smaller screens */
-}
-
-.align-center {
+/* Uniform, Colorful Multi-Select Chips */
+.radio-pill {
+  display: inline-flex;
   align-items: center;
-}
-
-.justify-center {
   justify-content: center;
+  gap: 0.45rem;
+  height: 36px;
+  padding: 0 1rem;
+  border-radius: 9999px;
+  white-space: nowrap;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: #312e81;
+  border: 1.5px solid transparent;
+  background:
+    linear-gradient(135deg, #eef2ff 0%, #fdf2f8 100%) padding-box,
+    linear-gradient(135deg, #818cf8 0%, #f472b6 100%) border-box;
+  box-shadow: 0 2px 6px rgba(99, 102, 241, 0.08);
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.2s ease;
 }
 
-/* Gap Variable Mapping */
-.gap-md {
-  gap: 32px; /* Balanced spacing between the dynamic quiz cards */
+.radio-pill input[type="checkbox"] {
+  margin: 0;
+  width: 14px;
+  height: 14px;
+  accent-color: #7c3aed;
+  cursor: pointer;
+  flex-shrink: 0;
 }
 
-/* Responsive Micro-adjustments */
-@media (max-width: 768px) {
-  main {
-    padding: 24px 16px;
-  }
-  
-  .gap-md {
-    gap: 20px; /* Tighter gap on tablet and mobile screens */
-  }
+.radio-pill:hover {
+  background:
+    linear-gradient(135deg, #e0e7ff 0%, #fce7f3 100%) padding-box,
+    linear-gradient(135deg, #4f46e5 0%, #db2777 100%) border-box;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(139, 92, 246, 0.2);
+}
+
+.radio-pill.active {
+  background: linear-gradient(135deg, #6366f1 0%, #a855f7 50%, #ec4899 100%);
+  border: 1.5px solid transparent;
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(168, 85, 247, 0.38);
+}
+
+.radio-pill.active input[type="checkbox"] {
+  accent-color: #ffffff;
+}
+
+/* Dark Mode Chips */
+body.dark-theme .radio-pill:not(.active) {
+  color: #e0e7ff;
+  background:
+    linear-gradient(135deg, #1e293b 0%, #272042 100%) padding-box,
+    linear-gradient(135deg, #6366f1 0%, #ec4899 100%) border-box;
+}
+
+body.dark-theme .radio-pill:not(.active):hover {
+  background:
+    linear-gradient(135deg, #283548 0%, #37285c 100%) padding-box,
+    linear-gradient(135deg, #818cf8 0%, #f472b6 100%) border-box;
+}
+
+
+.quiz-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  align-items: start;
+  gap: 1.5rem;
+  width: 100%;
+}
+
+/* Reset tall heights & enforce compact, clean card layout */
+.quiz-grid > * {
+  width: 100% !important;
+  height: auto !important;
+  min-height: unset !important;
+  max-height: none !important;
+  margin: 0 !important;
+  border-radius: 14px;
+  overflow: hidden;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.3s ease;
+}
+
+.quiz-grid > *:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(99, 102, 241, 0.2);
+}
+
+
+/* Dark Mode Styling for Cards */
+body.dark-theme .quiz-grid > * {
+  background-color: #1e293b !important;
+  border-color: #334155 !important;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.35);
+}
+
+body.dark-theme .quiz-grid > * h1,
+body.dark-theme .quiz-grid > * h2,
+body.dark-theme .quiz-grid > * h3,
+body.dark-theme .quiz-grid > * h4,
+body.dark-theme .quiz-grid > * [class*="title"] {
+  color: #f8fafc !important;
+}
+
+body.dark-theme .quiz-grid > * p,
+body.dark-theme .quiz-grid > * [class*="desc"] {
+  color: #cbd5e1 !important;
+}
+
+.no-results-text {
+  grid-column: 1 / -1;
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: #64748b;
+  margin-top: 2rem;
+}
+
+body.dark-theme .no-results-text {
+  color: #94a3b8;
 }
