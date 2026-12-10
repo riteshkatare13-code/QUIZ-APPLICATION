@@ -158,9 +158,19 @@ quizify/
 
 ## **📸 Screenshots & Demo**
 
- <img width="1526" height="640" alt="Screenshot 2026-12-09 161530" src="https://github.com/user-attachments/assets/15f12c09-22c9-4b53-9f08-e9be20dad10d" />
+ <img width="1528" height="726" alt="image" src="https://github.com/user-attachments/assets/49f55587-7bda-442c-aa18-3a30ecec355d" />
 
- <img width="1430" height="685" alt="Screenshot 2026-12-09 161620" src="https://github.com/user-attachments/assets/156c54b5-dab1-4299-b51f-7772f2b8ef70" />
+ <img width="1484" height="697" alt="image" src="https://github.com/user-attachments/assets/ab7eeffc-65bc-4b28-914e-a81eca453d7d" />
+
+ <img width="1505" height="718" alt="image" src="https://github.com/user-attachments/assets/56c93af4-eaed-4916-ace8-bd9af1146774" />
+
+ <img width="1526" height="711" alt="image" src="https://github.com/user-attachments/assets/2bd064a6-c2e4-4a3a-93ee-3fd6892e5aea" />
+
+ <img width="1515" height="735" alt="image" src="https://github.com/user-attachments/assets/7505879d-206f-4930-803a-e5299348bcd6" />
+
+
+
+
 
 
 
