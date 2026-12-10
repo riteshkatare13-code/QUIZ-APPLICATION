@@ -55,6 +55,7 @@ const quizzes = [
     id: uuid(),
     category: "Geography",
     image: "https://images.pexels.com/photos/33415524/pexels-photo-33415524.jpeg",
+    video: "/videos/geography.mp4",
     type: "Geography STACK",
     description: "Geography quiz competition",
     quiz: [
@@ -104,6 +105,7 @@ const quizzes = [
     id: uuid(),
     category: "History",
     image: "https://www.ivyscholars.com/wp-content/uploads/2025/09/Where-to-Publish-History-Research-1024x683.jpg",
+    video: "/videos/history.mp4",
     type: "History STACK",
     description: "Travel through time.",
     quiz: [
@@ -453,6 +455,7 @@ const quizzes = [
     id: uuid(),
     category: "Mathematics",
     image: "/images/mathematics.jpg",
+    video: "/videos/maths.mp4",
     type: "Mathematics STACK",
     description: "Numbers, shapes and logic.",
     quiz: [
